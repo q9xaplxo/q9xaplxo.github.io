@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911国产精英视频_高清国产精英短视频平台_国产原创视频精选</title>
+<meta name="description" content="911国产精英视频是专注国产原创精英内容的高清短视频平台，汇聚城市纪录、创意短片与人物故事，为观众提供流畅、清晰、有品质的国产视频观看体验。">
+<meta name="keywords" content="911国产精英视频,国产精英视频,高清国产短视频,国产原创视频">
+<meta name="author" content="911国产精英视频">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b3fbf;
+  --brand-dark:#102a86;
+  --brand-soft:#e8edfc;
+  --accent:#f2612a;
+  --ink:#16203a;
+  --ink-2:#4a5570;
+  --line:#dfe4f2;
+  --bg:#f6f8ff;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,58,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark);white-space:nowrap}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#5f86ff);
+  color:#fff;font-size:.82rem;font-weight:800;letter-spacing:.5px;
+  box-shadow:0 6px 16px rgba(27,63,191,.32);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;
+  color:var(--ink-2);font-weight:500;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.btn{
+  border:0;cursor:pointer;font:inherit;border-radius:10px;padding:.55rem 1.05rem;
+  font-weight:600;font-size:.92rem;transition:.2s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(27,63,191,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.btn-ghost{background:var(--brand-soft);color:var(--brand-dark)}
+.btn-ghost:hover{background:#d7e0fb}
+.menu-toggle{display:none;background:var(--brand-soft);border:0;border-radius:9px;width:42px;height:42px;font-size:1.2rem;cursor:pointer;color:var(--brand-dark)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f1f63 0%,#1b3fbf 52%,#3e6df0 100%);
+  color:#fff;padding:4.6rem 0 4.2rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -55% auto;width:620px;height:620px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(242,97,42,.5),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:3rem;align-items:center;position:relative;z-index:2}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:1.5px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.32rem .85rem;border-radius:99px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4vw,2.9rem);line-height:1.28;margin-bottom:1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd8a8}
+.hero p.lead{font-size:1.02rem;color:rgba(255,255,255,.88);max-width:34rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.9rem}
+.hero-actions .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.hero-actions .btn-primary:hover{background:#eef2ff}
+.hero-actions .btn-line{background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff}
+.hero-actions .btn-line:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;gap:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.75)}
+.hero-media{position:relative}
+.hero-media .screen{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 26px 60px rgba(4,10,40,.45);
+}
+.hero-media .screen img{aspect-ratio:16/10;object-fit:cover}
+.hero-media .float-card{
+  position:absolute;left:-18px;bottom:-26px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.8rem 1rem;display:flex;gap:.7rem;align-items:center;
+  box-shadow:var(--shadow);max-width:88%;
+}
+.hero-media .float-card .dot{width:9px;height:9px;border-radius:50%;background:#26c281;flex:0 0 auto;animation:pulse 1.8s infinite}
+.hero-media .float-card small{display:block;color:var(--ink-2);font-size:.75rem}
+.hero-media .float-card strong{font-size:.9rem}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(38,194,129,.5)}50%{box-shadow:0 0 0 8px rgba(38,194,129,0)}}
+
+/* ---------- section base ---------- */
+section{padding:4rem 0}
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.7vw,2rem);line-height:1.35;margin-bottom:.6rem}
+.sec-head p{color:var(--ink-2)}
+.alt-bg{background:var(--white)}
+
+/* ---------- filter / search ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);margin-bottom:1.8rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 240px;min-width:0;
+  background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.15rem .3rem .15rem .8rem}
+.search-box input{
+  border:0;background:transparent;font:inherit;padding:.55rem 0;flex:1;min-width:0;color:var(--ink);outline:none
+}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.48rem .85rem;font:inherit;font-weight:600;cursor:pointer}
+.search-box button:hover{background:var(--brand-dark)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--white);border-radius:99px;
+  padding:.36rem .9rem;font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.86rem;color:var(--ink-2);margin-bottom:1.2rem;min-height:1.3em}
+.result-hint b{color:var(--brand-dark)}
+
+/* ---------- cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.v-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.v-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(22,32,58,.14);border-color:#c8d4f7}
+.v-card .thumb{position:relative;overflow:hidden}
+.v-card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.v-card:hover .thumb img{transform:scale(1.05)}
+.v-card .dur{
+  position:absolute;right:.6rem;bottom:.6rem;background:rgba(10,18,45,.78);color:#fff;
+  font-size:.74rem;padding:.12rem .5rem;border-radius:6px;letter-spacing:.5px;
+}
+.v-card .cat{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.72rem;font-weight:700;padding:.14rem .55rem;border-radius:6px;
+}
+.v-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.v-body h3{font-size:1.02rem;line-height:1.45}
+.v-body p{font-size:.875rem;color:var(--ink-2);flex:1}
+.v-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.78rem;color:var(--ink-2);padding-top:.35rem;border-top:1px dashed var(--line)}
+.mini-actions{display:flex;gap:.35rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;font:inherit;font-size:.76rem;
+  padding:.28rem .55rem;cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:.25rem;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn[data-on="true"]{background:#fff2ec;border-color:#f8b79c;color:#c8431a}
+.empty-msg{
+  display:none;grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--ink-2);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-msg.show{display:block}
+
+/* ---------- about split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split .txt h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:1rem;line-height:1.35}
+.split .txt p{color:var(--ink-2);margin-bottom:.9rem}
+.checklist{display:grid;gap:.6rem;margin-top:1.2rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.8rem;font-weight:800;margin-top:.15rem;
+}
+
+/* ---------- feature cards ---------- */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.f-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.25rem;
+  transition:.22s;
+}
+.f-card:hover{border-color:#bccbfa;box-shadow:var(--shadow);transform:translateY(-3px)}
+.f-card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.9rem;
+}
+.f-card h3{font-size:1rem;margin-bottom:.45rem}
+.f-card p{font-size:.875rem;color:var(--ink-2)}
+
+/* ---------- timeline / news ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;transition:.2s;
+}
+.news-item:hover{border-color:#bccbfa;box-shadow:var(--shadow)}
+.news-date{
+  background:var(--brand-soft);color:var(--brand-dark);border-radius:11px;text-align:center;
+  padding:.45rem .7rem;font-weight:800;font-size:.78rem;line-height:1.25;white-space:nowrap;
+}
+.news-date b{display:block;font-size:1.15rem}
+.news-item h3{font-size:.98rem;margin-bottom:.2rem}
+.news-item p{font-size:.85rem;color:var(--ink-2)}
+.news-item .go{font-size:.82rem;font-weight:700;color:var(--brand);white-space:nowrap}
+.news-item .go:hover{color:var(--accent)}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:52rem;margin-inline:auto;display:grid;gap:.8rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;font:inherit;font-weight:700;
+  padding:1.05rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{transition:transform .25s;color:var(--brand);font-weight:800;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,#132a7a,#1b3fbf 60%,#3e6df0);
+  color:#fff;border-radius:22px;padding:3rem 2rem;text-align:center;
+  box-shadow:0 24px 50px rgba(19,42,122,.3);
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.8rem}
+.cta p{color:rgba(255,255,255,.85);max-width:38rem;margin:0 auto 1.6rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{background:#eef2ff}
+
+/* ---------- footer ---------- */
+footer.site{background:#0d1734;color:#b9c3dd;padding:3.4rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.4rem}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.5px}
+footer.site a{color:#b9c3dd;transition:.18s}
+footer.site a:hover{color:#fff}
+footer.site ul{display:grid;gap:.5rem}
+.foot-brand .logo{color:#fff;margin-bottom:.8rem}
+.foot-brand p{max-width:22rem;line-height:1.8;color:#95a1c2}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.3rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8b96b6;font-size:.82rem;
+}
+
+/* ---------- misc ---------- */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;display:none;
+  box-shadow:0 10px 24px rgba(27,63,191,.4);z-index:120;transition:.2s;
+}
+#toTop.show{display:grid;place-items:center}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#101a3a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,16,38,.55);display:none;place-items:center;z-index:210;padding:1rem;
+}
+.modal.show{display:grid}
+.modal .box{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.7rem;box-shadow:0 30px 70px rgba(0,0,0,.35);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.6rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.9rem;margin-bottom:1.2rem}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+  .hero-media .float-card{left:0}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(22,32,58,.12);padding:.6rem 0 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;width:min(92%,var(--max));margin-inline:auto;gap:.15rem}
+  nav.main a{padding:.7rem .8rem}
+  .menu-toggle{display:grid;place-items:center}
+  .nav-tools .btn-ghost{display:none}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .news-item{grid-template-columns:auto 1fr}
+  .news-item .go{grid-column:2}
+  section{padding:3rem 0}
+}
+@media (max-width:600px){
+  .card-grid{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding:3.2rem 0 3.4rem}
+  .hero-stats{gap:1.4rem}
+  .filter-bar{padding:.8rem}
+  .hero-media .float-card{position:static;margin-top:1rem;max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="911国产精英视频首页">
+      <span class="mark">911</span>
+      <span>911国产精英视频</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">精选视频</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#advantages">内容优势</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制链接</button>
+      <button class="btn btn-primary" id="submitBtn" type="button">创作者投稿</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">国产原创 · 精英品质 · 高清流畅</span>
+        <h1>911国产精英视频，记录属于<em>国产创作者</em>的高光时刻</h1>
+        <p class="lead">911国产精英视频聚焦国产原创内容，以城市纪实、人物访谈、创意短片与生活美学为主线，把镜头交给认真做内容的人，让每一段国产精英视频都值得被看见。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览精选视频</a>
+          <a class="btn btn-line" href="#about">了解我们的选片标准</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3,200+</b><span>国产原创片源</span></div>
+          <div><b>480万</b><span>月度观看人次</span></div>
+          <div><b>96%</b><span>高清画质占比</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="screen">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="国产精英视频创作团队在影棚内调试摄影机与灯光" loading="eager" width="900" height="563">
+        </div>
+        <div class="float-card">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <strong>今日新增 42 条国产精英视频</strong>
+            <small>审核通过后进入精选池</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Featured</span>
+        <h2>本周精选国产精英视频</h2>
+        <p>按照题材标签筛选感兴趣的国产短视频，或直接搜索片名与创作者。所有内容均为国产原创，画质统一为高清及以上。</p>
+      </div>
+
+      <div class="filter-bar">
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="skip">搜索视频</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、创作者或标签，如「城市」「人物」" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip" data-cat="全部" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-cat="城市纪录" aria-pressed="false" type="button">城市纪录</button>
+          <button class="chip" data-cat="人物故事" aria-pressed="false" type="button">人物故事</button>
+          <button class="chip" data-cat="创意短片" aria-pressed="false" type="button">创意短片</button>
+          <button class="chip" data-cat="生活美学" aria-pressed="false" type="button">生活美学</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint" aria-live="polite">正在展示 <b>全部</b> 国产精英视频，共 <b id="countNum">6</b> 条。</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="v-card" data-cat="城市纪录" data-title="凌晨四点的城市 配送员的十二小时">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=720&q=70" alt="国产精英视频城市纪录作品：清晨城市街道与骑行的配送员" loading="lazy" width="720" height="450">
+            <span class="cat">城市纪录</span><span class="dur">12:40</span>
+          </div>
+          <div class="v-body">
+            <h3>凌晨四点的城市：配送员的十二小时</h3>
+            <p>跟拍三位城市配送员，用一整天的行动轨迹还原城市苏醒的过程，呈现国产精英视频对普通劳动者的长期关注。</p>
+            <div class="v-meta">
+              <span>导演 周南 · 2.4万次观看</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="412"><span aria-hidden="true">♡</span> <span class="n">412</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="v-card" data-cat="人物故事" data-title="灯光师老陈 三十年片场手记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=720&q=70" alt="国产精英视频人物故事作品：老灯光师在片场调整灯具" loading="lazy" width="720" height="450">
+            <span class="cat">人物故事</span><span class="dur">18:05</span>
+          </div>
+          <div class="v-body">
+            <h3>灯光师老陈：三十年片场手记</h3>
+            <p>从胶片时代到数字摄制，一位国产影视幕后工作者讲述他对光线的理解，也串起了国产影像工业的变迁。</p>
+            <div class="v-meta">
+              <span>导演 林寻 · 1.8万次观看</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="367"><span aria-hidden="true">♡</span> <span class="n">367</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="v-card" data-cat="创意短片" data-title="一镜到底 穿越老城区的九十秒">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=720&q=70" alt="国产精英视频创意短片作品：镜头穿过老城区巷弄的连续画面" loading="lazy" width="720" height="450">
+            <span class="cat">创意短片</span><span class="dur">01:32</span>
+          </div>
+          <div class="v-body">
+            <h3>一镜到底：穿越老城区的九十秒</h3>
+            <p>用长镜头串联老城区的早点摊、修表铺与街角书店，展现国产精英视频在镜头语言上的实验精神。</p>
+            <div class="v-meta">
+              <span>导演 顾远 · 3.1万次观看</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="528"><span aria-hidden="true">♡</span> <span class="n">528</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="v-card" data-cat="生活美学" data-title="一碗手作面 小城早餐的温度">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=720&q=70" alt="国产精英视频生活美学作品：小城早点铺里刚出锅的手作面条" loading="lazy" width="720" height="450">
+            <span class="cat">生活美学</span><span class="dur">08:16</span>
+          </div>
+          <div class="v-body">
+            <h3>一碗手作面：小城早餐的温度</h3>
+            <p>记录一家开了二十七年的面馆，从和面到下锅的全部工序，让国产精英视频里的烟火气更有分量。</p>
+            <div class="v-meta">
+              <span>导演 苏禾 · 2.9万次观看</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="615"><span aria-hidden="true">♡</span> <span class="n">615</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="v-card" data-cat="人物故事" data-title="青年动画团队 三年打磨七分钟">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=720&q=70" alt="国产精英视频人物故事作品：青年动画团队在工作室讨论分镜脚本" loading="lazy" width="720" height="450">
+            <span class="cat">人物故事</span><span class="dur">15:28</span>
+          </div>
+          <div class="v-body">
+            <h3>青年动画团队：三年打磨七分钟</h3>
+            <p>一支平均年龄二十六岁的国产动画团队，用三年时间完成一部七分钟短片，讲述国产精英视频背后的耐心与坚持。</p>
+            <div class="v-meta">
+              <span>导演 陈堃 · 1.5万次观看</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="289"><span aria-hidden="true">♡</span> <span class="n">289</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="v-card" data-cat="城市纪录" data-title="夜行列车 高铁检修班组的一夜">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=720&q=70" alt="国产精英视频城市纪录作品：夜间高铁检修班组检查列车走行部" loading="lazy" width="720" height="450">
+            <span class="cat">城市纪录</span><span class="dur">21:10</span>
+          </div>
+          <div class="v-body">
+            <h3>夜行列车：高铁检修班组的一夜</h3>
+            <p>凌晨的检修库里，班组要在四小时内完成百余项检查，这支国产精英视频把镜头对准保障城市运转的幕后力量。</p>
+            <div class="v-meta">
+              <span>导演 何川 · 2.2万次观看</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="443"><span aria-hidden="true">♡</span> <span class="n">443</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-msg" id="emptyMsg">没有找到匹配的国产精英视频，试试更换关键词或切换题材标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="911国产精英视频的内容评审现场，团队在投影前讨论国产短视频选题" loading="lazy" width="900" height="675">
+      <div class="txt">
+        <span class="tag">About</span>
+        <h2>什么是 911国产精英视频</h2>
+        <p>911国产精英视频是一个面向国产原创影像内容的高清视频平台。我们把“精英”理解为一种内容态度：选题扎实、拍摄认真、叙事完整。无论是城市洪流里的普通一天，还是创作者打磨数年的短片，只要足够用心，就值得进入精选池。</p>
+        <p>平台采用编辑推荐与数据反馈相结合的选片机制。每一部进入首页的国产精英视频，都要经过画质、声音、字幕与版权四项基础审核，再由评审小组从叙事完成度、影像质感与选题价值三个维度打分。</p>
+        <p>我们不追求片量上的堆叠，而更在意观看体验的完整：统一的高清码率、清晰的章节标记、可读性良好的字幕样式，以及克制而准确的封面呈现。</p>
+        <ul class="checklist">
+          <li>国产原创优先，所有上线内容均完成版权核验</li>
+          <li>高清为默认标准，重要作品提供更高码率版本</li>
+          <li>字幕、封面与简介由编辑统一规范，减少误导信息</li>
+          <li>创作者可查看播放与完播数据，持续优化作品</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="advantages" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Why Us</span>
+        <h2>国产精英视频的四项内容标准</h2>
+        <p>从选题到成片，我们把这四项标准贯彻在每一次审核与推荐中，让观众打开任意一条国产精英视频都有稳定的品质预期。</p>
+      </div>
+      <div class="features">
+        <div class="f-card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>画质清晰稳定</h3>
+          <p>默认高清起播，自适应码率根据网络状况智能切换，尽量避免卡顿与模糊，保证国产精英视频的观看流畅度。</p>
+        </div>
+        <div class="f-card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>选题真实扎实</h3>
+          <p>鼓励长期跟踪与实地拍摄，人物故事必须有真实采访支撑，城市纪录需交代时间与地点，拒绝拼凑式内容。</p>
+        </div>
+        <div class="f-card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>叙事完整可读</h3>
+          <p>要求有清晰的起承转合与字幕信息，短片也应有完整表达。编辑会协助创作者完善简介与章节说明。</p>
+        </div>
+        <div class="f-card">
+          <div class="ico" aria-hidden="true">♡</div>
+          <h3>尊重创作者与观众</h3>
+          <p>不诱导点击、不夸大标题，评论区保持理性讨论氛围，让国产精英视频的口碑来自内容本身。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Updates</span>
+        <h2>平台动态与国产影像观察</h2>
+        <p>关于国产精英视频的专题策划、创作者扶持与技术升级，我们会在这里同步最新进展。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>12</b>月03日</div>
+          <div>
+            <h3>「城市一日」专题上线，收录 36 部国产精英视频</h3>
+            <p>专题以一天二十四小时为线索，串联不同城市的生活切片，涵盖配送、夜市、检修、早班地铁等真实场景。</p>
+          </div>
+          <a class="go" href="#featured">查看片单</a>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11</b>月26日</div>
+          <div>
+            <h3>创作者扶持计划第三期开放报名</h3>
+            <p>面向国产原创短片与纪录方向，提供拍摄设备支持、后期指导与首页推荐位，报名截止至本月底。</p>
+          </div>
+          <a class="go" href="#submitBtnAnchor" id="submitBtnAnchor">了解计划</a>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11</b>月18日</div>
+          <div>
+            <h3>播放器升级：支持章节标记与倍速记忆</h3>
+            <p>新版播放器为长片增加章节跳转，并记住上次观看进度，方便观众完整看完一部国产精英视频。</p>
+          </div>
+          <a class="go" href="#faq">技术说明</a>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11</b>月07日</div>
+          <div>
+            <h3>人物故事单元新增 12 位幕后创作者</h3>
+            <p>本期聚焦灯光、录音、剪辑等幕后岗位，用国产精英视频记录那些不常出现在镜头前的专业身影。</p>
+          </div>
+          <a class="go" href="#featured">观看单元</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="tag">FAQ</span>
+        <h2>关于国产精英视频的常见问题</h2>
+        <p>如果你对观看、投稿或版权有疑问，可以先看看下面的解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">911国产精英视频的内容来源是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>内容主要来自国产原创创作者投稿与平台自制专题，所有上线作品均完成版权核验。我们不搬运、不二次剪辑他人作品，确保每一条国产精英视频都有清晰的授权来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看是否需要注册或付费？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前精选片单可免费观看，高清版本默认开放。注册账号后可收藏片单、保存观看进度并参与评论，收藏与点赞状态会保存在本地与账号中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何投稿自己的国产原创短片？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击页面右上角的「创作者投稿」按钮，填写作品名称、时长、题材与授权说明即可提交。审核通常在五个工作日内完成，通过后会收到邮件通知与上线排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">画质不清晰或播放卡顿怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>播放器会根据网络状况自动切换码率。如仍出现卡顿，可在播放设置中手动选择清晰度，或检查本地网络。我们建议在稳定带宽环境下观看高清版本的国产精英视频，以获得完整视听效果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现内容问题如何反馈？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每条视频详情页均提供举报入口，可选择版权、误导信息或画质问题等类别。我们会在收到反馈后三个工作日内核查，并对确实存在问题的内容做下架或修正处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把你的国产精英视频带到更多观众面前</h2>
+        <p>无论你是独立导演、纪录片团队还是内容工作室，只要作品足够认真，我们都愿意为它留出一个位置。提交作品，加入 911国产精英视频的创作者行列。</p>
+        <button class="btn btn-primary" id="submitBtn2" type="button">立即投稿</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark">911</span><span>911国产精英视频</span></div>
+        <p>专注国产原创影像的高清视频平台，以编辑推荐与内容标准为核心，记录城市、人物与生活里的真实高光。</p>
+      </div>
+      <div>
+        <h4>浏览内容</h4>
+        <ul>
+          <li><a href="#featured">精选国产精英视频</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#advantages">内容标准</a></li>
+          <li><a href="#news">平台动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作者</h4>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#faq">投稿常见问题</a></li>
+          <li><a href="#news">扶持计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">观看帮助</a></li>
+          <li><a href="#faq">版权与举报</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 911国产精英视频 · 国产原创影像内容平台</span>
+      <span>内容均为国产原创 · 高清播放 · 尊重版权</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="box">
+    <h3 id="modalTitle">创作者投稿</h3>
+    <p id="modalText">投稿通道已准备就绪。请准备作品名称、时长、题材与授权说明，提交后五个工作日内会有审核结果。本页面演示环境下仅作入口提示。</p>
+    <div class="row">
+      <button class="btn btn-ghost" id="modalClose" type="button">关闭</button>
+      <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* search + filter */
+  var input = document.getElementById('searchInput');
+  var form = document.getElementById('searchForm');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.v-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var hint = document.getElementById('resultHint');
+  var countNum = document.getElementById('countNum');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentCat = '全部';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var q = currentQuery.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === '全部') || (card.getAttribute('data-cat') === currentCat);
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countNum.textContent = visible;
+    emptyMsg.classList.toggle('show', visible === 0);
+    var catLabel = currentCat === '全部' ? '全部' : currentCat;
+    if(q){
+      hint.innerHTML = '搜索「' + escapeHtml(currentQuery) + '」，当前分类 <b>' + catLabel + '</b>，共 <b>' + visible + '</b> 条国产精英视频。';
+    }else{
+      hint.innerHTML = '正在展示 <b>' + catLabel + '</b> 国产精英视频，共 <b>' + visible + '</b> 条。';
+    }
+  }
+
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = input.value;
+    applyFilter();
+    if(currentQuery.trim()) showToast('已按关键词筛选国产精英视频');
+  });
+
+  input.addEventListener('input', function(){
+    currentQuery = input.value;
+    applyFilter();
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var n = btn.querySelector('.n');
+      if(on){
+        btn.setAttribute('data-on','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.firstElementChild.textContent = '♡';
+        n.textContent = base;
+      }else{
+        btn.setAttribute('data-on','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.firstElementChild.textContent = '♥';
+        n.textContent = base + 1;
+        showToast('已点赞这条国产精英视频');
+      }
+    });
+  });
+
+  /* favorite buttons */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      if(on){
+        btn.setAttribute('data-on','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.lastChild.textContent = ' 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('data-on','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.lastChild.textContent = ' 已收藏';
+        showToast('已加入我的片单');
+      }
+    });
+  });
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  copyBtn.addEventListener('click', copyLink);
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* modal */
+  var modal = document.getElementById('modal');
+  var modalOk = document.getElementById('modalOk');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('show');
+    modalOk.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  ['submitBtn','submitBtn2','submitBtnAnchor'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el){
+      el.addEventListener('click', function(e){
+        e.preventDefault();
+        openModal();
+      });
+    }
+  });
+  modalOk.addEventListener('click', function(){ closeModal(); showToast('投稿入口已记录，请留意审核通知'); });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "911国产精英视频",
+  "alternateName": "911国产精英视频平台",
+  "url": "https://www.911guochanjingying.example/",
+  "description": "911国产精英视频是专注国产原创精英内容的高清短视频平台，汇聚城市纪录、创意短片与人物故事。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "911国产精英视频",
+    "description": "国产原创影像内容平台，以编辑推荐与内容标准为核心。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.911guochanjingying.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+                                 </html>
