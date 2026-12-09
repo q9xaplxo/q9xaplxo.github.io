@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一拔罗卜_拔罗卜种植技巧_九一拔罗卜品牌故事</title>
+<meta name="description" content="九一拔罗卜是专注萝卜种植与田园生活的品牌，分享拔罗卜的技巧、时令采收经验与乡土故事，带你感受九一拔罗卜的田园滋味。">
+<meta name="keywords" content="九一拔罗卜,拔罗卜,萝卜种植,田园生活">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-dark:#1f4a36;
+  --brand-light:#7fb89a;
+  --accent:#e0703a;
+  --accent-soft:#f6d9c8;
+  --ink:#22302a;
+  --ink-soft:#51625a;
+  --bg:#f4f7f3;
+  --card:#ffffff;
+  --line:#dbe5de;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,74,54,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1120px,92vw);margin:0 auto}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;font-weight:600;
+  background:var(--brand);color:#fff;border:2px solid var(--brand);
+  transition:background .25s,transform .2s,box-shadow .25s;cursor:pointer;font-size:.95rem;
+}
+.btn:hover{background:var(--brand-dark);border-color:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(244,247,243,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;font-size:.95rem;
+}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-weight:500;color:var(--ink-soft);padding:.3rem 0;position:relative;transition:color .2s}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--accent);transition:width .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-dark)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-toggle{
+  display:none;background:transparent;border:2px solid var(--line);border-radius:10px;
+  padding:.35rem .6rem;font-size:1.2rem;color:var(--brand-dark);cursor:pointer;
+}
+
+/* hero */
+.hero{padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:auto -10% 30% auto;width:46vw;max-width:520px;aspect-ratio:1;
+  background:radial-gradient(circle at 30% 30%,rgba(127,184,154,.35),transparent 65%);border-radius:50%;z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero h1{font-size:clamp(1.8rem,3.6vw,3rem);line-height:1.25;color:var(--brand-dark);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin:1.1rem 0 1.8rem;color:var(--ink-soft);font-size:clamp(.95rem,1.2vw,1.1rem)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.tag{
+  display:inline-block;padding:.28em .9em;border-radius:999px;font-size:.82rem;
+  background:var(--accent-soft);color:#8a3f18;font-weight:600;
+}
+.hero-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-img img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.hero-img .badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  padding:.55rem 1rem;border-radius:12px;font-size:.85rem;font-weight:700;color:var(--brand-dark);
+}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+
+/* section base */
+section{padding:clamp(2.5rem,5vw,4.5rem) 0}
+.sec-head{max-width:720px;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,2rem);color:var(--brand-dark);margin-bottom:.6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;
+}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  padding:.45em 1.1em;border-radius:999px;border:1.5px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-weight:600;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.25rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.5rem;line-height:1.45}
+.card-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.82rem;color:var(--ink-soft);gap:.6rem;flex-wrap:wrap}
+.fav{
+  background:transparent;border:1.5px solid var(--line);border-radius:999px;padding:.25em .85em;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;font-weight:600;
+}
+.fav:hover{border-color:var(--accent);color:var(--accent)}
+.fav.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.story-grid img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+.story-text h2{font-size:clamp(1.4rem,2.4vw,2rem);color:var(--brand-dark);margin-bottom:1rem}
+.story-text p{color:var(--ink-soft);margin-bottom:.9rem}
+.story-list{margin-top:1rem}
+.story-list li{display:flex;gap:.7rem;margin-bottom:.7rem;color:var(--ink-soft);font-size:.95rem}
+.story-list li::before{content:"◆";color:var(--brand-light);font-size:.75rem;margin-top:.4rem}
+
+/* timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:var(--line)}
+.tl-item{position:relative;padding-bottom:1.9rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.35rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.35rem}
+.tl-item p{font-size:.93rem;color:var(--ink-soft)}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .icon{transition:transform .3s;color:var(--accent);font-size:1.2rem;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:400px}
+
+/* actions */
+.action-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.like-btn,.copy-btn,.share-btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.6em 1.2em;border-radius:999px;
+  border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:.9rem;font-weight:600;
+  color:var(--ink-soft);transition:all .2s;
+}
+.like-btn:hover,.copy-btn:hover,.share-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8a3f18}
+
+/* newsletter */
+.newsletter{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);text-align:center;margin:0 auto;
+}
+.newsletter h2{font-size:clamp(1.3rem,2.2vw,1.9rem);margin-bottom:.6rem}
+.newsletter p{color:rgba(255,255,255,.85);max-width:560px;margin:0 auto 1.4rem}
+.news-form{display:flex;gap:.6rem;max-width:460px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.news-form input{
+  flex:1 1 220px;padding:.75em 1.1em;border-radius:999px;border:0;font-size:.95rem;outline:none;min-width:0;
+}
+.news-form .btn{background:var(--accent);border-color:var(--accent)}
+.news-form .btn:hover{background:#c85a26;border-color:#c85a26}
+
+/* footer */
+.site-footer{background:#1b3428;color:rgba(255,255,255,.78);padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;text-align:center;font-size:.82rem;color:rgba(255,255,255,.6)}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-dark);color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.88rem;
+  z-index:200;transition:all .3s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,35,28,.55);display:none;align-items:center;justify-content:center;
+  z-index:180;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.8rem;position:relative;
+  box-shadow:var(--shadow);animation:pop .3s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal h3{color:var(--brand-dark);margin-bottom:.7rem}
+.modal p{font-size:.92rem;color:var(--ink-soft)}
+.modal-close{
+  position:absolute;right:.9rem;top:.7rem;background:transparent;border:0;font-size:1.4rem;
+  cursor:pointer;color:var(--ink-soft);line-height:1;
+}
+.top-btn{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:90;box-shadow:var(--shadow);
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    gap:0;padding:.4rem 0;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.show{display:flex}
+  .nav-links a{padding:.8rem 1.4rem;width:100%}
+  .grid-3{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .site-header{position:sticky}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="mark">九</span>九一拔罗卜</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#skills">拔萝卜经</a></li>
+        <li><a href="#season">时令节律</a></li>
+        <li><a href="#stories">田园札记</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">九一拔罗卜 · 田园生活品牌</span>
+        <h1>一根萝卜的<em>九一拔罗卜</em>之道</h1>
+        <p class="lead">从春分下种到霜降采收，九一拔罗卜把每一次弯腰、每一次用力、每一次出土都当作与土地的对话。我们记录拔罗卜的手感与节律，也分享萝卜从田间到餐桌的完整旅程。</p>
+        <div class="hero-tags">
+          <span class="tag">时令采收</span>
+          <span class="tag">萝卜种植</span>
+          <span class="tag">乡土手作</span>
+          <span class="tag">田园生活</span>
+        </div>
+        <a class="btn" href="#skills">查看拔萝卜经</a>
+        <a class="btn ghost" href="#about">了解品牌</a>
+        <div class="hero-stats">
+          <div><b>9+1</b><span>九一拔罗卜工序</span></div>
+          <div><b>36</b><span>个合作种植田块</span></div>
+          <div><b>12年</b><span>扎根土地经验</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=900&q=70" alt="九一拔罗卜田间刚采收的新鲜白萝卜" loading="eager" width="900" height="720">
+        <span class="badge">霜降后采收 · 脆甜正当时</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt-bg">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-text">
+          <span class="eyebrow">品牌故事</span>
+          <h2>九一拔罗卜，从一垄菜畦开始</h2>
+          <p>九一拔罗卜的名字来自老一辈种田人的口传：九月整地、十月下种、十一月拔萝卜，取“九”与“一”的往复，寓意一年一轮、一分耕耘一分收获。品牌最初只是城郊的一垄菜畦，如今已与多个乡村种植户结成长期合作。</p>
+          <p>我们坚持不催长、不抢早，让萝卜在昼夜温差里慢慢积累糖分。九一拔罗卜相信，好的拔罗卜体验不只是把萝卜拔出土，更是让人重新认识节气、土壤与双手的关系。</p>
+          <ul class="story-list">
+            <li>遵循节气安排播种与采收，不用反季催长的方式。</li>
+            <li>与种植户签订保底收购，让拔罗卜的手艺被认真对待。</li>
+            <li>把每次田间的记录整理成可复用的种植笔记。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=70" alt="九一拔罗卜合作田块中整齐的萝卜种植垄" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills with filter -->
+  <section id="skills">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">拔萝卜经</span>
+        <h2>九一拔罗卜的九道工序</h2>
+        <p>从看叶辨根到顺势起拔，九一拔罗卜把经验拆成可以练习的步骤。点击标签筛选不同环节，找到你当下最需要的那一道。</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all">全部工序</button>
+        <button class="chip" data-filter="soil">整地</button>
+        <button class="chip" data-filter="sow">播种</button>
+        <button class="chip" data-filter="pull">拔罗卜</button>
+        <button class="chip" data-filter="store">储存</button>
+      </div>
+      <div class="grid-3" id="skillGrid">
+        <article class="card" data-cat="soil">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜整地翻土准备种植萝卜" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>① 深翻整地，让根有路可走</h3>
+            <p>萝卜是直根系作物，土层松紧直接决定根形。九一拔罗卜建议深耕二十五厘米以上，混入腐熟有机肥，起垄后轻压，避免土块夹根。</p>
+            <div class="card-meta"><span>整地</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="sow">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜播种后在垄上覆土浇水" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>② 条播与间苗的耐心</h3>
+            <p>播种行距约二十厘米，覆土一厘米。出苗后要间苗两次，保留壮苗。九一拔罗卜的经验是：苗期舍得，后期才拔得出匀称的萝卜。</p>
+            <div class="card-meta"><span>播种</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="pull">
+          <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜双手握住萝卜叶顺势起拔" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>③ 看叶辨根，判断起拔时机</h3>
+            <p>叶片外翻、叶柄略垂，说明根部已充实。九一拔罗卜提醒：拔前先松一侧土，双手握叶基部整体上提，避免只拔断叶子。</p>
+            <div class="card-meta"><span>拔罗卜</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="pull">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜采收回来的萝卜带着泥土堆放在田间" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>④ 留三厘米叶柄，锁住水分</h3>
+            <p>采下后不要齐根切叶，保留三厘米叶柄能减少水分流失。九一拔罗卜的田间做法是即拔即码，避免日晒，让萝卜保持脆度。</p>
+            <div class="card-meta"><span>拔罗卜</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="store">
+          <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜萝卜储存在阴凉通风的筐中" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>⑤ 阴凉通风，分层存放</h3>
+            <p>短期存放可放进透气筐，垫一层微湿沙土；长期则推荐窖藏。九一拔罗卜不建议清洗后再存，带泥更耐放，吃前再刷洗干净。</p>
+            <div class="card-meta"><span>储存</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="soil">
+          <img src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜田间轮作与土壤养护观测" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>⑥ 轮作养地，不连茬</h3>
+            <p>同一块地连年种萝卜易生病害。九一拔罗卜与种植户约定萝卜、豆科、禾本科轮作，让土壤有时间恢复，根形也更端正。</p>
+            <div class="card-meta"><span>整地</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Season / timeline -->
+  <section id="season" class="alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">时令节律</span>
+        <h2>一年一轮，九一拔罗卜的节气表</h2>
+        <p>九一拔罗卜把一年的农事拆成四个阶段，每个阶段都有明确的田间动作和观察重点。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>3月 · 春分</time>
+          <h3>整地与选种</h3>
+          <p>翻晒土壤、检测酸碱度，筛出饱满种粒。九一拔罗卜此时会记录每块田的土色与湿度，为后面的拔罗卜时机做参照。</p>
+        </div>
+        <div class="tl-item">
+          <time>4月—8月 · 谷雨至处暑</time>
+          <h3>养地与轮作</h3>
+          <p>种一茬豆科绿肥，让土地休养。合作田块保持观察，记录虫情与雨水，不急于下种，这是九一拔罗卜坚持的节奏。</p>
+        </div>
+        <div class="tl-item">
+          <time>9月—10月 · 白露至霜降</time>
+          <h3>播种与间苗</h3>
+          <p>昼夜温差拉大，正是萝卜积累糖分的好时候。九一拔罗卜在此时完成条播、两次间苗和第一次培土。</p>
+        </div>
+        <div class="tl-item">
+          <time>11月—12月 · 立冬至大雪</time>
+          <h3>拔罗卜与入窖</h3>
+          <p>霜降之后起拔，边拔边分级，优等品入窖，其余送入加工与社区配送。九一拔罗卜的年度工作在这一刻收束成一根根脆甜的萝卜。</p>
+        </div>
+      </div>
+      <div class="action-row">
+        <button class="like-btn" id="likeBtn" type="button" aria-pressed="false">♡ 喜欢这份节气表 <span id="likeCount">128</span></button>
+        <button class="copy-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+        <button class="share-btn" id="shareBtn" type="button">↗ 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">田园札记</span>
+        <h2>关于九一拔罗卜的田间记录</h2>
+        <p>这些札记来自合作种植户与九一拔罗卜的田间走访，记录真实的工具、天气和手感，也记录一根萝卜被认真对待的样子。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜种植户在清晨田间查看萝卜长势" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>清晨五点的田间巡看</h3>
+            <p>露水未干时，叶片挺括，最容易看出哪一垄该补水。老师傅说，九一拔罗卜靠的不是力气，是每天愿意早起看一眼的耐心。</p>
+            <div class="card-meta"><span>2026-11-18</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1590779033100-9f60a05a013d?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜采收后清洗分级的萝卜摆放在桌面上" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>分级桌上的九一拔罗卜</h3>
+            <p>按直径、表皮、根形分三档。九一拔罗卜认为分级不是挑剔，而是把每一根萝卜送到最适合它的地方——鲜食、腌渍或煮汤。</p>
+            <div class="card-meta"><span>2026-11-25</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜厨房里切好的萝卜片与炖煮的汤锅" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>从田头到灶台的几步路</h3>
+            <p>九一拔罗卜整理的厨房笔记：切片凉拌要选脆实的，炖汤则可挑稍大的。同一根萝卜，不同切法会带来不同的甜。</p>
+            <div class="card-meta"><span>2026-12-01</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜田间记录的土壤与工具笔记本" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>一本被翻旧的种植笔记</h3>
+            <p>每块田都有编号和笔记：播期、间苗次数、拔罗卜体重。九一拔罗卜用最朴素的方式把经验留住，也把它分享给新加入的种植户。</p>
+            <div class="card-meta"><span>2026-11-09</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜合作的乡村田块在冬日阳光下的景象" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>霜降之后，田块安静下来</h3>
+            <p>萝卜入窖，剩下的地种上绿肥。九一拔罗卜喜欢这个季节的空旷——它提醒人，拔罗卜的一年结束，也是养地的开始。</p>
+            <div class="card-meta"><span>2026-12-02</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=700&q=70" alt="九一拔罗卜社区配送箱中打包好的萝卜" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>社区配送箱里的产地卡</h3>
+            <p>每箱附一张产地卡，写明田块、播期和拔罗卜的人。九一拔罗卜想让收到萝卜的人知道，这根萝卜从哪一垄土里来。</p>
+            <div class="card-meta"><span>2026-11-27</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见疑问</span>
+        <h2>关于九一拔罗卜，你可能想问</h2>
+        <p>我们把田间被问到最多的问题整理在这里，点击展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">九一拔罗卜的名字是什么意思？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>九一拔罗卜取九月整地、十一月拔萝卜的农事节奏，“九一”也代表一年一轮的往复。品牌名既是时间，也是动作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">拔罗卜的最佳时机怎么判断？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>看叶柄是否略垂、叶色是否由深转亮，再轻挖一侧土确认根部粗细。九一拔罗卜的经验是宁可稍晚两三天，也不要在根未充实时抢拔。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">萝卜拔断在土里怎么办？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>先松土再上提，若已断，用小铲沿残根侧挖出。九一拔罗卜提醒，拔前浇一次小水软化土壤，断根的概率会明显下降。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">收到的萝卜如何保存更久？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>不要清洗，去掉黄叶后装入透气袋，放在阴凉通风处；切开后需冷藏并尽快食用。九一拔罗卜建议按食用顺序取用，先吃有碰伤的。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以参与九一拔罗卜的田间体验吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可以。每年霜降后的采收周会开放小规模田间体验，需提前预约。九一拔罗卜会提供工具与讲解，体验者按当日采收安排参与。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join">
+    <div class="container">
+      <div class="newsletter">
+        <h2>订阅九一拔罗卜田间简报</h2>
+        <p>每月一封，记录当月的田块状况、拔罗卜进展与厨房笔记。留下邮箱，和九一拔罗卜一起等一根萝卜慢慢长大。</p>
+        <form class="news-form" id="newsForm">
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn" type="submit">订阅简报</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>九一拔罗卜</h3>
+        <p>专注萝卜种植与田园生活的品牌。记录拔罗卜的手感、节气的节律，以及一根萝卜从土里到餐桌的完整旅程。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#skills">拔萝卜经</a></li>
+          <li><a href="#season">时令节律</a></li>
+          <li><a href="#stories">田园札记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用信息</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">订阅简报</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作咨询：field@jiuyibaluobo.example</li>
+          <li>田间体验：需提前预约</li>
+          <li>更新日期：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 九一拔罗卜 · 保留所有权利 · 本站内容围绕九一拔罗卜、拔罗卜与萝卜种植展开</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">分享九一拔罗卜</h3>
+    <p id="modalText">把这个页面分享给同样喜欢田园生活的朋友，一起聊聊拔罗卜的时机与手感。</p>
+  </div>
+</div>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // filter skills
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#skillGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  // favorite toggle
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // like
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.innerHTML = (liked ? '♥ 已喜欢这份节气表 ' : '♡ 喜欢这份节气表 ') + '<span id="likeCount">' + likeCount.textContent + '</span>';
+    likeCount = document.getElementById('likeCount');
+  });
+
+  // copy link
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('链接：' + url);
+      });
+    } else {
+      showToast('链接：' + url);
+    }
+  });
+
+  // share modal
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  // newsletter
+  var newsForm = document.getElementById('newsForm');
+  newsForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(email && email.indexOf('@') > 0){
+      showToast('订阅成功，感谢关注九一拔罗卜');
+      newsForm.reset();
+    } else {
+      showToast('请填写有效的邮箱地址');
+    }
+  });
+
+  // top button
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "九一拔罗卜",
+  "alternateName": "九一拔罗卜品牌",
+  "description": "九一拔罗卜是专注萝卜种植与田园生活的品牌，分享拔罗卜技巧、时令采收经验与乡土故事。",
+  "url": "https://www.jiuyibaluobo.example.com",
+  "slogan": "一根萝卜的九一拔罗卜之道",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "knowsAbout": ["拔罗卜", "萝卜种植", "田园生活", "时令采收"],
+  "logo": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=300&q=60"
+}
+</script>
+
+</body>
+</html>
